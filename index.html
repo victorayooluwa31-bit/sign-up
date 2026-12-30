@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap">
+    <title>Form Page</title>
+</head>
+<body>
+ <div class="form-container">
+ <form class="login-form form active" id="loginForm">
+    <h1 class="form-title"><img src="https://static.wikia.nocookie.net/characterprofile/images/e/e4/Tom_Cat_%28Tom_%26_Jerry%29_render.png/revision/latest?cb=20231201063005" alt="Logo" class="form-logo">Welcome Back!</h1>
+    <h2 class="form-subtitle">Login into Your Account</h2>
+    <p class="form-description">Log in to your account to continue where you left off.</p>
+    <label for="email" class="form-label">Email:</label>
+    <input type="email" id="email" name="email" required placeholder="example@email.com" class="form-input"><br>
+    <label for="password" class="form-label">Password:</label>
+    <input type="password" id="password" name="password" required placeholder="••••••••" maxlength="20" minlength="6" class="form-input"><br>
+    <button type="submit" class="form-button">SIGN IN</button><br>
+    <a href="#" class="form-link">Forgot your password?</a><br>
+    <p class="text">Don't have an account?
+            <a href="#" id="showSignup" class="form-link">Create an Account</a>
+        </p>
+ </form>
+ <dialog class="sign-in-dialog" id="sign-in-dialog" aria-labelledby="dialog-title">
+    <h2 id="dialog-title">Welcome Back!</h2>
+    <p>We're glad to see you again!</p>
+    <button type="button" class="dialog-close" id="dialog-close">Close</button>
+ </dialog>
+ <form id="signupForm" class="signup-form form">
+    <h1 class="form-title"><img src="https://static.wikia.nocookie.net/characterprofile/images/e/e4/Tom_Cat_%28Tom_%26_Jerry%29_render.png/revision/latest?cb=20231201063005" alt="Logo" class="form-logo">New User!</h1>
+        <h2 class="form-subtitle">Create Account</h2>
+        <label for="fullName" class="form-label">Full Name:</label>
+        <input type="text" id="fullName" name="fullName" required placeholder="John Doe" class="form-input">
+        <label for="signupEmail" class="form-label">Email Address:</label>
+        <input type="email" id="signupEmail" name="email" required placeholder="example@email.com" class="form-input">
+        <label for="signupPassword" class="form-label">Create Password:</label>
+        <input type="password" id="signupPassword" name="password" required placeholder="••••••••" maxlength="20" minlength="6" class="form-input">
+        <button type="submit" class="form-button">Create Account</button>
+        <p class="text">Already have an account?<a href="#" id="showLogin" class="form-link">Login</a></p><br>
+    </form>
+ </div>
+</body>
+</html>
